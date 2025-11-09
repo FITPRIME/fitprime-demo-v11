@@ -1,0 +1,19 @@
+<!doctype html><html lang="pt-br"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>FitPrime · Mulher Iniciante</title><link rel="stylesheet" href="assets/css/styles.css"/></head><body>
+<header class="header"><div class="left"><a href="index.html" class="btn ghost">← Voltar</a><img src="assets/img/logo.svg" alt="logo"/></div>
+<div class="right"><button class="btn ghost" onclick="openLogin()">Entrar</button></div></header>
+<div class="container"><section class="hero"><h1>Mulher Iniciante</h1><p>Semanas em módulos, downloads e vídeos (em breve).</p></section>
+<h2 style="margin:18px 0 8px 0">Semanas</h2>
+<div class="week-grid">
+<div class="week-card"><img src="assets/img/dumbbell.svg" alt="ícone"><div style="flex:1"><b>Semana 1</b><small style="color:var(--muted)">Planilha com marca d’água FITPRIME</small></div><a class='download' href='conteudos/mulher-iniciante/semana-1/fitprime-semana-1.pdf' download>Baixar</a></div>
+<div class="week-card"><img src="assets/img/dumbbell.svg" alt=""><div style="flex:1"><b>Semana 2</b><small style="color:var(--muted)">Em breve</small></div><button class="btn ghost">Em breve</button></div>
+<div class="week-card"><img src="assets/img/dumbbell.svg" alt=""><div style="flex:1"><b>Semana 3</b><small style="color:var(--muted)">Em breve</small></div><button class="btn ghost">Em breve</button></div>
+<div class="week-card"><img src="assets/img/dumbbell.svg" alt=""><div style="flex:1"><b>Semana 4</b><small style="color:var(--muted)">Em breve</small></div><button class="btn ghost">Em breve</button></div>
+</div></div>
+<footer class="footer">© FitPrime 2025</footer>
+<div id="loginModal" class="modal" onclick="if(event.target===this)closeLogin()"><div class="panel"><h3 style="margin:0 0 10px 0">Entrar</h3>
+<input class="input" id="email" placeholder="E-mail"/><input class="input" id="pass" type="password" placeholder="Senha"/>
+<div class="actions"><button class="btn red" onclick="fakeLogin()">Entrar</button><button class="btn ghost" onclick="closeLogin()">Fechar</button></div>
+</div></div>
+<script src="assets/js/main.js"></script></body></html>

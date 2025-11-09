@@ -1,0 +1,31 @@
+<!doctype html><html lang="pt-br"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>FitPrime · Programas</title><link rel="stylesheet" href="assets/css/styles.css"/></head><body>
+<header class="header"><div class="left"><img src="assets/img/logo.svg" alt="FitPrime"/><span class="badge">7 dias grátis</span></div>
+<div class="right"><button class="btn ghost" onclick="openLogin()">Entrar</button><a class="btn red" href="#planos">Assinar</a></div></header>
+<div class="container">
+<section class="hero"><h1>Programas FitPrime</h1><p>Preto, cinza, vermelho e ouro · foco em resultados · acesso por login.</p></section>
+<h2 style="margin:18px 0 6px 0">Para mulheres</h2>
+<div class="row">
+<article class="card"><div class="thumb"><span>Mulher · Iniciante</span></div><div class="body"><h3>Start Woman</h3><p>Estrutura semanal guiada para iniciantes.</p><div class="cta">
+<a class="btn red" href="mulher-iniciante.html">Abrir</a><a class="btn ghost" href="#">Prévia</a></div></div></article>
+<article class="card"><div class="thumb"><span>Mulher · Intermediário</span></div><div class="body"><h3>Woman Inter</h3><p>Em breve.</p></div></article>
+<article class="card"><div class="thumb"><span>Mulher · Avançado</span></div><div class="body"><h3>Woman Avançado</h3><p>Em breve.</p></div></article>
+</div>
+<h2 style="margin:18px 0 6px 0">Para homens</h2>
+<div class="row">
+<article class="card"><div class="thumb"><span>Homem · Iniciante</span></div><div class="body"><h3>Start Man</h3><p>Em breve.</p></div></article>
+<article class="card"><div class="thumb"><span>Homem · Intermediário</span></div><div class="body"><h3>Man Inter</h3><p>Em breve.</p></div></article>
+<article class="card"><div class="thumb"><span>Homem · Avançado</span></div><div class="body"><h3>Man Avançado</h3><p>Em breve.</p></div></article>
+</div>
+<section id="planos" class="pricing">
+<div class="plan"><h4>Plano Mensal</h4><div class="price">R$ 34,90</div><small>Cancele quando quiser</small><br/><button class="btn red" style="margin-top:8px">Assinar</button></div>
+<div class="plan"><h4>Plano Anual</h4><div class="price">R$ 29,90<span style="font-size:14px;color:var(--muted)">/mês</span></div><small>7 dias grátis</small><br/><button class="btn red need-auth" style="display:none;margin-top:8px">Começar Teste</button></div>
+</section>
+</div>
+<footer class="footer">© FitPrime 2025 · Tema escuro premium</footer>
+<div id="loginModal" class="modal" onclick="if(event.target===this)closeLogin()"><div class="panel"><h3 style="margin:0 0 10px 0">Entrar</h3>
+<input class="input" id="email" placeholder="E-mail"/><input class="input" id="pass" type="password" placeholder="Senha"/>
+<div class="actions"><button class="btn red" onclick="fakeLogin()">Entrar</button><button class="btn ghost" onclick="closeLogin()">Fechar</button><a class="link" style="margin-left:auto" href="#">Esqueci a senha</a></div>
+</div></div>
+<script src="assets/js/main.js"></script></body></html>
